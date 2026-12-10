@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Credenciais (proibido versionar)
+.env
+*.json.key
+service-account*.json
+credentials*.json
+gcp-key*.json
+*.pem
+
+# Dados locais
+data/
+*.csv
+*.parquet
+*.zip
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+profiles.yml
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow-webserver.pid
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
