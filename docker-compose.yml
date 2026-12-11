@@ -1,0 +1,7 @@
+services:
+  spark:
+    build: ./docker/spark
+    volumes:
+      - ./data:/app/data
+      - ./spark_jobs:/app/spark_jobs
+    working_dir: /app
