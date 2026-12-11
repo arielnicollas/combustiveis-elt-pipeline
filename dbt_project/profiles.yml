@@ -1,0 +1,7 @@
+combustiveis:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: ../data/warehouse.duckdb
+      threads: 2

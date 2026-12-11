@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_precos_exemplo
+    description: "Preços de exemplo lidos do Parquet gerado pelo Spark."
+    columns:
+      - name: preco
+        description: "Preço por litro."
+        data_tests:
+          - not_null
+      - name: estado
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ["SP", "MG"]
