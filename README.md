@@ -12,12 +12,16 @@ com câmbio e inflação?
 ## Arquitetura
 _(diagrama em breve)_
 
-## Stack
-Python · PySpark · BigQuery · dbt · Airflow · Docker · GitHub Actions
+## 🧰 Stack (100% local, custo zero)
+Python · PySpark · DuckDB · dbt · Docker · (Airflow e GitHub Actions nas próximas fases)
+
+## 💡 Decisão de projeto
+O projeto roda inteiro na máquina, sem conta de nuvem e sem custo.
+A migração para BigQuery está prevista apenas como target adicional do dbt.
 
 ## 🗺️ Roadmap
 - [x] Fase 0: Preparação
-- [ ] Fase 1: Ingestão
+- [x] Fase 1: Ingestão
 - [ ] Fase 2: Processamento com PySpark
 - [ ] Fase 3: Warehouse no BigQuery
 - [ ] Fase 4: Transformação com dbt
